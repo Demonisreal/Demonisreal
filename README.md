@@ -8,11 +8,11 @@
 
 <br />
 
-<a href="https://zeit-demo.dmn-software.com"><img src="https://img.shields.io/badge/DMN_Zeit-D7263D?style=for-the-badge&logo=clockify&logoColor=white" alt="DMN Zeit demo, live" /></a>
-<a href="https://ledger.dmn-software.com"><img src="https://img.shields.io/badge/Ledger_demo-6C4AB6?style=for-the-badge&logo=go&logoColor=white" alt="dmn-ledger demo, live" /></a>
-<a href="https://notebook.dmn-software.com"><img src="https://img.shields.io/badge/NotebookLM_clone-3FCF8E?style=for-the-badge&logo=googledocs&logoColor=white" alt="NotebookLM clone, live" /></a>
-<a href="https://minigames.dmn-software.com"><img src="https://img.shields.io/badge/Minigames-FF6B00?style=for-the-badge&logo=gamejolt&logoColor=white" alt="Minigames, live" /></a>
-<a href="https://status.dmn-software.com"><img src="https://img.shields.io/badge/Status_page-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Status page, live" /></a>
+<a href="https://zeit-demo.dmn-software.com"><img src="assets/badges/dmn-zeit.svg" alt="DMN Zeit demo, live" /></a>
+<a href="https://ledger.dmn-software.com"><img src="assets/badges/ledger-demo.svg" alt="dmn-ledger demo, live" /></a>
+<a href="https://notebook.dmn-software.com"><img src="assets/badges/notebooklm-clone.svg" alt="NotebookLM clone, live" /></a>
+<a href="https://minigames.dmn-software.com"><img src="assets/badges/minigames.svg" alt="Minigames, live" /></a>
+<a href="https://status.dmn-software.com"><img src="assets/badges/status-page.svg" alt="Status page, live" /></a>
 
 </div>
 
@@ -47,41 +47,41 @@ logs into, I write Go.
 
 **Main stack**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![TypeScript](assets/badges/typescript.svg)
+![React](assets/badges/react.svg)
+![Next.js](assets/badges/next-js.svg)
+![Node.js](assets/badges/node-js.svg)
+![NestJS](assets/badges/nestjs.svg)
+![Fastify](assets/badges/fastify.svg)
+![Tailwind CSS](assets/badges/tailwind.svg)
 
 **Also shipped with**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Go](assets/badges/go.svg)
+![SvelteKit](assets/badges/sveltekit.svg)
+![Vue](assets/badges/vue.svg)
+![Laravel](assets/badges/laravel.svg)
+![PHP](assets/badges/php.svg)
+![Lua](assets/badges/lua.svg)
 
 </td>
 <td valign="top" width="50%">
 
 **Data**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![PostgreSQL](assets/badges/postgresql.svg)
+![pgvector](assets/badges/pgvector.svg)
+![SQLite](assets/badges/sqlite.svg)
+![Supabase](assets/badges/supabase.svg)
+![SQL](assets/badges/sql.svg)
 
 **Platform**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](assets/badges/docker.svg)
+![GitHub Actions](assets/badges/actions.svg)
+![Capacitor](assets/badges/capacitor.svg)
+![Caddy](assets/badges/caddy.svg)
+![Git](assets/badges/git.svg)
 
 </td>
 </tr>
@@ -110,12 +110,12 @@ way around them.
 | **Tests** | 1709 unit, 1006 integration against Postgres in Testcontainers, 20 Playwright runs on desktop and mobile, KoSIT and veraPDF on the generated invoices |
 | **Stack** | NestJS 11, Kysely, PostgreSQL 17, React 19, TanStack Router and Query, React Aria, Vite, German and English |
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![All rights reserved](https://img.shields.io/badge/License-All_rights_reserved-lightgrey?style=flat-square)
+![TypeScript](assets/badges/typescript.svg)
+![NestJS](assets/badges/nestjs.svg)
+![React](assets/badges/react.svg)
+![PostgreSQL](assets/badges/postgresql.svg)
+![Docker](assets/badges/docker.svg)
+![All rights reserved](assets/badges/license-all-rights-reserved.svg)
 
 ### 📒 [dmn-ledger](https://github.com/Demonisreal/dmn-ledger) &nbsp;·&nbsp; [live demo](https://ledger.dmn-software.com)
 
@@ -139,11 +139,11 @@ in its log, and then watch the whole ledger being counted again.
 | **Measured** | Open load against Postgres on the same laptop, raw data in the repo. At a load both hold, Postgres answers faster. One node held 256,000 transfers a second, batched Postgres 32,000 |
 | **Not yet** | TLS, authentication, membership changes. The README says what each gap means today |
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Raft](https://img.shields.io/badge/Raft-6C4AB6?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
-![All rights reserved](https://img.shields.io/badge/License-All_rights_reserved-lightgrey?style=flat-square)
+![Go](assets/badges/go.svg)
+![Raft](assets/badges/raft.svg)
+![Docker](assets/badges/docker.svg)
+![Caddy](assets/badges/caddy.svg)
+![All rights reserved](assets/badges/license-all-rights-reserved.svg)
 
 ### 📓 [notebooklm-clone](https://github.com/Demonisreal/notebooklm-clone) &nbsp;·&nbsp; [live demo](https://notebook.dmn-software.com)
 
@@ -161,11 +161,11 @@ and the fact that authorisation is enforced by the database rather than by the A
 | **Studio** | Generated briefings, FAQs, study guides, mind maps and AI voiced audio overviews |
 | **Stack** | Next.js 16, NestJS 11, PostgreSQL 17 with pgvector 0.8, Supabase, Gemini, Tailwind 4 |
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![All rights reserved](https://img.shields.io/badge/License-All_rights_reserved-lightgrey?style=flat-square)
+![TypeScript](assets/badges/typescript.svg)
+![Next.js](assets/badges/next-js.svg)
+![NestJS](assets/badges/nestjs.svg)
+![Supabase](assets/badges/supabase.svg)
+![All rights reserved](assets/badges/license-all-rights-reserved.svg)
 
 ### 🎮 [dmn_minigame](https://github.com/DMN-Software/dmn_minigame) &nbsp;·&nbsp; [play it](https://minigames.dmn-software.com)
 
@@ -183,11 +183,11 @@ submits **the inputs it pressed**, and the server replays the run to compute the
 | **Privacy** | IPs are only ever stored and rate limited as `sha256(ip + salt)`, and `trustProxy` is deliberately scoped so `X-Forwarded-For` cannot be spoofed |
 | **Lean by choice** | Two prod dependencies in the API, two in the frontend, `node:sqlite` from the standard library, no ORM, no build step on the server |
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![All rights reserved](https://img.shields.io/badge/License-All_rights_reserved-lightgrey?style=flat-square)
+![TypeScript](assets/badges/typescript.svg)
+![React](assets/badges/react.svg)
+![Fastify](assets/badges/fastify.svg)
+![Docker](assets/badges/docker.svg)
+![All rights reserved](assets/badges/license-all-rights-reserved.svg)
 
 ### 📡 [dmn-status](https://github.com/Demonisreal/dmn-status) &nbsp;·&nbsp; [status page](https://status.dmn-software.com)
 
@@ -208,11 +208,11 @@ resolution and connect is refused. The source can be read, but it is not license
 | **Hardening** | argon2id, `__Host-` cookies, CSRF over an origin check plus a masked token, login limited per IP, a CSP without inline code, `/metrics` behind a bearer token |
 | **Deployment** | distroless image with a read-only filesystem behind Caddy, `go test -race` and govulncheck in CI |
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
-![All rights reserved](https://img.shields.io/badge/License-All_rights_reserved-lightgrey?style=flat-square)
+![Go](assets/badges/go.svg)
+![SQLite](assets/badges/sqlite.svg)
+![Docker](assets/badges/docker.svg)
+![Caddy](assets/badges/caddy.svg)
+![All rights reserved](assets/badges/license-all-rights-reserved.svg)
 
 ---
 
@@ -254,7 +254,7 @@ permission. That covers dmn-zeit, notebooklm-clone, dmn-ledger, dmn-status and d
 
 React, Node.js and TypeScript, ideally somewhere the database is treated as part of the design.
 
-<a href="mailto:kontakt@dmn-software.com"><img src="https://img.shields.io/badge/kontakt%40dmn--software.com-D7263D?style=for-the-badge" alt="Mail kontakt@dmn-software.com" /></a>
+<a href="mailto:kontakt@dmn-software.com"><img src="assets/badges/kontakt-at-dmn-software-com.svg" alt="Mail kontakt@dmn-software.com" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=110&section=footer" width="100%" alt="" />
 
