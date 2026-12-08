@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=190&section=header&text=Leon&fontSize=54&fontColor=ffffff&fontAlignY=34&desc=React%20%C2%B7%20Node.js%20%C2%B7%20TypeScript&descAlignY=56&descSize=19" width="100%" alt="Leon, React Node.js TypeScript" />
+<img src="assets/banner/header.svg" width="100%" alt="Leon, React Node.js TypeScript" />
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=3178C6&center=true&vCenter=true&width=620&lines=React+%2B+Next.js+%2B+TypeScript;Node.js+%2B+NestJS+%2B+PostgreSQL;Row+Level+Security+enforced+in+the+database;E-invoices+that+pass+the+KoSIT+validator;Hybrid+RAG+search+over+pgvector;Raft+and+a+write-ahead+log+of+my+own+in+Go" alt="React + Next.js + TypeScript, Node.js + NestJS + PostgreSQL, Row Level Security in the database, e-invoices that pass the KoSIT validator, hybrid RAG search over pgvector, Raft and a write-ahead log of my own in Go" />
-</a>
+<img src="assets/banner/typing.svg" alt="React + Next.js + TypeScript, Node.js + NestJS + PostgreSQL, Row Level Security in the database, e-invoices that pass the KoSIT validator, hybrid RAG search over pgvector, Raft and a write-ahead log of my own in Go" />
 
 <br />
 
@@ -197,7 +195,7 @@ Self-hosted monitoring in Go. One binary, the standard library plus a CGO free S
 `x/crypto`, no JavaScript build step anywhere. The work sits in the check path and the state
 around it rather than in the page: a check resolves the hostname first and only then decides
 whether it may dial the address it got back, so a record that flips to a private IP between
-resolution and connect is refused. The source can be read, but it is not licensed for reuse.
+resolution and connect is refused. MIT licensed, so you can use it as you like.
 
 |  |  |
 |---|---|
@@ -212,7 +210,7 @@ resolution and connect is refused. The source can be read, but it is not license
 ![SQLite](assets/badges/sqlite.svg)
 ![Docker](assets/badges/docker.svg)
 ![Caddy](assets/badges/caddy.svg)
-![All rights reserved](assets/badges/license-all-rights-reserved.svg)
+![MIT](assets/badges/license-mit.svg)
 
 ---
 
@@ -244,7 +242,10 @@ resolution and connect is refused. The source can be read, but it is not license
 
 The repositories here are public so you can read them, not so you can reuse them. All rights are
 reserved: no use, copying, modification or redistribution, in whole or in part, without my written
-permission. That covers dmn-zeit, notebooklm-clone, dmn-ledger, dmn-status and dmn_minigame.
+permission. That covers dmn-zeit, notebooklm-clone, dmn-ledger and dmn_minigame.
+
+dmn-status is the exception: it is under the MIT licence, so you are free to use, change and
+redistribute it.
 
 ---
 
@@ -256,6 +257,6 @@ React, Node.js and TypeScript, ideally somewhere the database is treated as part
 
 <a href="mailto:kontakt@dmn-software.com"><img src="assets/badges/kontakt-at-dmn-software-com.svg" alt="Mail kontakt@dmn-software.com" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=110&section=footer" width="100%" alt="" />
+<img src="assets/banner/footer.svg" width="100%" alt="" />
 
 </div>
