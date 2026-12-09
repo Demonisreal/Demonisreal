@@ -24,10 +24,11 @@ are the same types the component renders. I like the systems where the hard part
 layer, such as retrieval, access control and migrations that survive contact with production. Lately
 that means business software with roles, approvals and a month-end close, where a wrong number is
 a legal problem and not just a bug. For a service that should be one binary on a machine nobody
-logs into, I write Go.
+logs into, I write Go. And right now I am building a larger system in Java and Spring Boot.
 
 - ⏱️ **[dmn-zeit](https://github.com/Demonisreal/dmn-zeit)**, NestJS, React and Postgres: working time, leave and invoices under German labour and tax law, with roles, approvals and a month-end close. [Try the demo](https://zeit-demo.dmn-software.com)
 - 📒 **[dmn-ledger](https://github.com/Demonisreal/dmn-ledger)**, a replicated double-entry ledger in Go with its own Raft and write-ahead log. Its simulator and tests have to find 22 planted bugs. [Break it](https://ledger.dmn-software.com)
+- ⚡ **[dmn-mako](https://github.com/Demonisreal/dmn-mako)**, work in progress: market communication for a small German electricity supplier in Java 25 and Spring Boot 4, with its own streaming EDIFACT library, rule checks per format version and supplier switching end to end. Meter readings and the cockpit are still to come
 - 🔍 **[notebooklm-clone](https://github.com/Demonisreal/notebooklm-clone)**, Next.js and NestJS over Postgres with hybrid vector and full text retrieval. [Try it](https://notebook.dmn-software.com)
 - 🎮 **[dmn_minigame](https://github.com/DMN-Software/dmn_minigame)**, React and Node, with a leaderboard that cannot be lied to: the server replays your inputs and computes the score itself
 - 📡 **[dmn-status](https://github.com/Demonisreal/dmn-status)**, a Go uptime service watching HTTP, TCP and game server (FXServer) targets, with a public page in German and English. [See it](https://status.dmn-software.com)
@@ -61,6 +62,12 @@ logs into, I write Go.
 ![Laravel](assets/badges/laravel.svg)
 ![PHP](assets/badges/php.svg)
 ![Lua](assets/badges/lua.svg)
+
+**Building with right now**
+
+![Java](assets/badges/java.svg)
+![Spring Boot](assets/badges/spring-boot.svg)
+![Kafka](assets/badges/kafka.svg)
 
 </td>
 <td valign="top" width="50%">
@@ -141,6 +148,36 @@ in its log, and then watch the whole ledger being counted again.
 ![Raft](assets/badges/raft.svg)
 ![Docker](assets/badges/docker.svg)
 ![Caddy](assets/badges/caddy.svg)
+![All rights reserved](assets/badges/license-all-rights-reserved.svg)
+
+### ⚡ [dmn-mako](https://github.com/Demonisreal/dmn-mako) &nbsp;·&nbsp; work in progress
+
+> The market communication of a small German electricity supplier: read, check and answer EDIFACT files, switch customers in and out, keep every deadline.
+
+Every electricity supplier in Germany exchanges EDIFACT messages with grid and metering operators,
+under rules that change with each format version and deadlines counted in market working days.
+dmn-mako does that for a small supplier as a modular monolith. It is not finished. The platform,
+the incoming side and supplier switching in both directions work end to end, meter readings, the
+Angular cockpit and the operations side are not built yet. The README keeps a table of what exists
+and what does not.
+
+|  |  |
+|---|---|
+| **EDIFACT** | Own streaming reader and writer for UTILMD, MSCONS, APERAK and CONTRL, no framework underneath, with a memory test under a 32 MiB heap |
+| **Validation** | Syntax and AHB checks per format version for 25 check identifiers, rules kept as YAML data, answered with CONTRL and APERAK within their deadlines |
+| **Processes** | Supplier switching as new and as previous supplier, a market working day calendar for 2025 to 2027, anything unclear parked as a clarification case, a simulator playing grid and metering operator |
+| **Interfaces** | REST API for sales with an Idempotency-Key and Problem Details, described in OpenAPI, process events on Kafka through an outbox |
+| **Architecture** | Spring Modulith with a database schema per module, boundaries checked by Spring Modulith and ArchUnit, 14 ADRs and an arc42 document |
+| **Tests** | 2,312 tests: unit, property based, architecture, integration with Testcontainers and end to end against the simulator. PIT kills 88 to 97 % of the mutants, CI fails below 80 % |
+| **Stack** | Java 25, Spring Boot 4, Spring Modulith, PostgreSQL, Kafka, Keycloak, Docker Compose |
+| **Not yet** | Meter readings and substitute values, the Angular cockpit, Helm, dashboards, a demo |
+
+![Status: Work in progress](assets/badges/status-work-in-progress.svg)
+![Java](assets/badges/java.svg)
+![Spring Boot](assets/badges/spring-boot.svg)
+![PostgreSQL](assets/badges/postgresql.svg)
+![Kafka](assets/badges/kafka.svg)
+![Docker](assets/badges/docker.svg)
 ![All rights reserved](assets/badges/license-all-rights-reserved.svg)
 
 ### 📓 [notebooklm-clone](https://github.com/Demonisreal/notebooklm-clone) &nbsp;·&nbsp; [live demo](https://notebook.dmn-software.com)
@@ -231,6 +268,7 @@ resolution and connect is refused. MIT licensed, so you can use it as you like.
 - **Rules without a clock.** In dmn-zeit the labour law sits in a package with no I/O where "now" is a parameter, so a night shift across the daylight saving change is an ordinary unit test.
 - **Tests where it can go wrong quietly.** Invoice numbers under concurrency, RLS on every tenant table, e-invoices against the official validator. The happy path gets fewer.
 - **Break it on purpose.** dmn-ledger has 22 bugs behind a build tag, and the simulator and the tests have to find every one of them. A test suite that never fails has not shown that it can.
+- **Kill the mutants, not just the lines.** dmn-mako runs PIT in CI and fails the build when fewer than 80 % of the mutants die. Coverage only says a line ran, not that a test would notice it changing.
 - **Measure against the boring option.** The ledger is benchmarked against a plain Postgres on the same disk, and the README says where Postgres wins.
 - **Write down the parts that are hard to re-derive.** Why the retrieval is hybrid, why RRF and not a weighted score, [that kind of thing](https://github.com/Demonisreal/notebooklm-clone/blob/main/docs/hybrid-search.md).
 - **One codebase, both platforms.** Capacitor over a separate Swift and Kotlin app, as long as the product does not need the difference.
@@ -242,7 +280,7 @@ resolution and connect is refused. MIT licensed, so you can use it as you like.
 
 The repositories here are public so you can read them, not so you can reuse them. All rights are
 reserved: no use, copying, modification or redistribution, in whole or in part, without my written
-permission. That covers dmn-zeit, notebooklm-clone, dmn-ledger and dmn_minigame.
+permission. That covers dmn-zeit, notebooklm-clone, dmn-ledger, dmn-mako and dmn_minigame.
 
 dmn-status is the exception: it is under the MIT licence, so you are free to use, change and
 redistribute it.
