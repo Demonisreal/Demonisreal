@@ -8,6 +8,7 @@
 
 <a href="https://zeit-demo.dmn-software.com"><img src="assets/badges/dmn-zeit.svg" alt="DMN Zeit demo, live" /></a>
 <a href="https://ledger.dmn-software.com"><img src="assets/badges/ledger-demo.svg" alt="dmn-ledger demo, live" /></a>
+<a href="https://github.com/Demonisreal/dmn-mako"><img src="assets/badges/dmn-mako-wip.svg" alt="dmn-mako, work in progress" /></a>
 <a href="https://notebook.dmn-software.com"><img src="assets/badges/notebooklm-clone.svg" alt="NotebookLM clone, live" /></a>
 <a href="https://minigames.dmn-software.com"><img src="assets/badges/minigames.svg" alt="Minigames, live" /></a>
 <a href="https://status.dmn-software.com"><img src="assets/badges/status-page.svg" alt="Status page, live" /></a>
