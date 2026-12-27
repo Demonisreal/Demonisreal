@@ -9,6 +9,7 @@
 <a href="https://zeit-demo.dmn-software.com"><img src="assets/badges/dmn-zeit.svg" alt="DMN Zeit demo, live" /></a>
 <a href="https://ledger.dmn-software.com"><img src="assets/badges/ledger-demo.svg" alt="dmn-ledger demo, live" /></a>
 <a href="https://github.com/Demonisreal/dmn-mako"><img src="assets/badges/dmn-mako-wip.svg" alt="dmn-mako, work in progress" /></a>
+<a href="https://github.com/Demonisreal/kriegich"><img src="assets/badges/kriegich.svg" alt="Kriegich, Android app" /></a>
 <a href="https://notebook.dmn-software.com"><img src="assets/badges/notebooklm-clone.svg" alt="NotebookLM clone, live" /></a>
 <a href="https://minigames.dmn-software.com"><img src="assets/badges/minigames.svg" alt="Minigames, live" /></a>
 <a href="https://status.dmn-software.com"><img src="assets/badges/status-page.svg" alt="Status page, live" /></a>
@@ -30,6 +31,7 @@ logs into, I write Go. And right now I am building a larger system in Java and S
 - ⏱️ **[dmn-zeit](https://github.com/Demonisreal/dmn-zeit)**, NestJS, React and Postgres: working time, leave and invoices under German labour and tax law, with roles, approvals and a month-end close. [Try the demo](https://zeit-demo.dmn-software.com)
 - 📒 **[dmn-ledger](https://github.com/Demonisreal/dmn-ledger)**, a replicated double-entry ledger in Go with its own Raft and write-ahead log. Its simulator and tests have to find 22 planted bugs. [Break it](https://ledger.dmn-software.com)
 - ⚡ **[dmn-mako](https://github.com/Demonisreal/dmn-mako)**, work in progress: market communication for a small German electricity supplier in Java 25 and Spring Boot 4, with its own streaming EDIFACT library, rule checks per format version and supplier switching end to end. Meter readings and the cockpit are still to come
+- ⏰ **[kriegich](https://github.com/Demonisreal/kriegich)**, an everyday Android app in Flutter, Rust and Kotlin. Its alarm only stops once you have photographed the right thing in your flat, and it needs neither an account nor a network
 - 🔍 **[notebooklm-clone](https://github.com/Demonisreal/notebooklm-clone)**, Next.js and NestJS over Postgres with hybrid vector and full text retrieval. [Try it](https://notebook.dmn-software.com)
 - 🎮 **[dmn_minigame](https://github.com/DMN-Software/dmn_minigame)**, React and Node, with a leaderboard that cannot be lied to: the server replays your inputs and computes the score itself
 - 📡 **[dmn-status](https://github.com/Demonisreal/dmn-status)**, a Go uptime service watching HTTP, TCP and game server (FXServer) targets, with a public page in German and English. [See it](https://status.dmn-software.com)
@@ -58,6 +60,9 @@ logs into, I write Go. And right now I am building a larger system in Java and S
 **Also shipped with**
 
 ![Go](assets/badges/go.svg)
+![Rust](assets/badges/rust.svg)
+![Flutter](assets/badges/flutter.svg)
+![Kotlin](assets/badges/kotlin.svg)
 ![SvelteKit](assets/badges/sveltekit.svg)
 ![Vue](assets/badges/vue.svg)
 ![Laravel](assets/badges/laravel.svg)
@@ -181,6 +186,33 @@ and what does not.
 ![Docker](assets/badges/docker.svg)
 ![All rights reserved](assets/badges/license-all-rights-reserved.svg)
 
+### ⏰ [kriegich](https://github.com/Demonisreal/kriegich) &nbsp;·&nbsp; Android, in German
+
+> An alarm that rings until you have photographed the coffee machine, and the rest of the day around it.
+
+An Android app for getting up, cooking, shopping, the household and getting out. It runs without an
+account and without a network, a server of your own is optional. Flutter draws and stores, Rust
+decides, Kotlin does what has to keep running while the app is closed. How the parts fit together is
+in [docs/AUFBAU.md](https://github.com/Demonisreal/kriegich/blob/main/docs/AUFBAU.md), written in
+German like the app itself.
+
+|  |  |
+|---|---|
+| **Alarm** | A small neural network on the phone compares the camera picture with your own photos. The plan is readable before the first unlock, so a restart overnight does not silence it. A randomised test with restarts and clock changes checks that no promised alarm is lost |
+| **Rules** | Every decision is a pure Rust function with no clock, database or network, checked against about 3,000 JSON cases |
+| **Kitchen** | Dishes from what is in the fridge, a shopping list by aisle, receipts and leaflets read from a photo, a cooking plan that gets everything done at the same time |
+| **Mountains** | Your steps climb one of 44 real mountains, drawn from elevation data packed to about 30 KB each |
+| **Privacy** | Encrypted SQLite with the key in the Android Keystore. Sync is sealed on the phone, so the server stores entries it cannot read. Only the AI features send photos and lists in the clear, through your own server and with your own key |
+| **Tests** | About 7,500 in Flutter, 400 in Kotlin, plus the Rust side and the server against Postgres |
+| **Stack** | Flutter, Rust, Kotlin, SQLite, axum, PostgreSQL, Docker Compose |
+
+![Flutter](assets/badges/flutter.svg)
+![Rust](assets/badges/rust.svg)
+![Kotlin](assets/badges/kotlin.svg)
+![SQLite](assets/badges/sqlite.svg)
+![PostgreSQL](assets/badges/postgresql.svg)
+![All rights reserved](assets/badges/license-all-rights-reserved.svg)
+
 ### 📓 [notebooklm-clone](https://github.com/Demonisreal/notebooklm-clone) &nbsp;·&nbsp; [live demo](https://notebook.dmn-software.com)
 
 > Upload your sources, chat with them, and trace every sentence of the answer back to the passage it came from.
@@ -281,7 +313,8 @@ resolution and connect is refused. MIT licensed, so you can use it as you like.
 
 The repositories here are public so you can read them, not so you can reuse them. All rights are
 reserved: no use, copying, modification or redistribution, in whole or in part, without my written
-permission. That covers dmn-zeit, notebooklm-clone, dmn-ledger, dmn-mako and dmn_minigame.
+permission. That covers dmn-zeit, notebooklm-clone, dmn-ledger, dmn-mako, kriegich and
+dmn_minigame.
 
 dmn-status is the exception: it is under the MIT licence, so you are free to use, change and
 redistribute it.
