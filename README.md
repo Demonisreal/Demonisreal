@@ -35,6 +35,7 @@ logs into, I write Go. And right now I am building a larger system in Java and S
 - 🔍 **[notebooklm-clone](https://github.com/Demonisreal/notebooklm-clone)**, Next.js and NestJS over Postgres with hybrid vector and full text retrieval. [Try it](https://notebook.dmn-software.com)
 - 🎮 **[dmn_minigame](https://github.com/DMN-Software/dmn_minigame)**, React and Node, with a leaderboard that cannot be lied to: the server replays your inputs and computes the score itself
 - 📡 **[dmn-status](https://github.com/Demonisreal/dmn-status)**, a Go uptime service watching HTTP, TCP and game server (FXServer) targets, with a public page in German and English. [See it](https://status.dmn-software.com)
+- 🍲 Contributed to **[mealie](https://github.com/mealie-recipes/mealie)**, a self-hosted recipe manager: [fixed cut-off units and quantities](https://github.com/mealie-recipes/mealie/pull/9404) in the ingredient editor
 - 💼 Working as **DMN Software** (sole proprietorship) for a handful of regular clients, in React, Vue, Lua and Go
 - 🏗️ Before that, as a full-stack developer: a **platform for care professionals**, in daily use and shipped as a native iOS and Android app
 - 🧭 And before that: **technical coordination** for an LMS and an identity verification app used by around 130 German public health offices, both Laravel and React
